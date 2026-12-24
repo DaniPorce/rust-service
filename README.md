@@ -24,9 +24,7 @@ curl http://localhost:8000/users
 Aggiungi un utente inviando JSON con un ID numerico e un nome:
 
 ```bash
-curl -X POST http://localhost:8000/users \\
-  -H 'Content-Type: application/json' \\
-  -d '{"id":1,"name":"Ada Lovelace"}'
+curl -X POST http://localhost:8000/users -H 'Content-Type: application/json' -d '{"id":1,"name":"Ada Lovelace"}'
 ```
 
 Richiama `GET /users` per vedere l'utente. Un nome vuoto o un ID già presente non viene aggiunto; la risposta indica il problema. Non ci sono endpoint di modifica o cancellazione.
